@@ -1,0 +1,7 @@
+venv/
+data/
+__pycache__/
+workspace/pages/
+*.sqlite3
+chroma_db/
+vector_storage/

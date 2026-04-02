@@ -1,0 +1,42 @@
+{
+  "user1": {
+    "user_id": "user1",
+    "category": "MBC",
+    "marks": {
+      "maths": 95.0,
+      "physics": 85.0,
+      "chemistry": 95.0
+    },
+    "school_type": "",
+    "preferred_branches": [
+      "Computer Science",
+      "Mechanical",
+      "Artificial Intelligence"
+    ],
+    "preferred_locations": [],
+    "financial_background": "",
+    "disability": false,
+    "created_at": "2025-11-04T17:32:06.734669",
+    "last_updated": "2025-11-17T12:56:49.852020"
+  },
+  "student_001": {
+    "user_id": "student_001",
+    "category": "OC",
+    "marks": {
+      "maths": 95.0,
+      "physics": 90.0,
+      "chemistry": 88.0
+    },
+    "school_type": "",
+    "preferred_branches": [
+      "Computer Science",
+      "Mechanical",
+      "Artificial Intelligence"
+    ],
+    "preferred_locations": [],
+    "financial_background": "",
+    "disability": false,
+    "created_at": "2025-11-05T12:55:37.566178",
+    "last_updated": "2025-11-17T12:55:48.709455"
+  }
+}

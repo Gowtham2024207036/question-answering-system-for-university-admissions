@@ -1,0 +1,18 @@
+{
+  "extraction_summary": {
+    "total_chunks_processed": 50,
+    "successful_chunks": 40,
+    "failed_chunks": 10,
+    "success_rate": 80.0,
+    "total_qa_extracted": 40,
+    "unique_qa_pairs": 40,
+    "output_file": "llm_qa_fixed.jsonl",
+    "model_used": "openai/gpt-oss-20b",
+    "api_endpoint": "http://127.0.0.1:1234/v1",
+    "extracted_at": "2025-11-05T02:50:28.726338"
+  },
+  "generation_quality": {
+    "llm_generated": 40,
+    "fallback_extraction": 0
+  }
+}

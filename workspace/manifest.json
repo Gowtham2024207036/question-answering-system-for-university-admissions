@@ -1,0 +1,887 @@
+{
+  "generated_at": "2025-10-22T15:44:20.622500Z",
+  "files": [
+    {
+      "filename": "2_Information_Brochure.pdf",
+      "path": "data\\pdfs\\2_Information_Brochure.pdf",
+      "doc_id": "2_Information_Brochure",
+      "md5": "02d95132d9cba98e44c0519dff3ce711",
+      "num_pages": 46,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "8_TNEA_2024_Counselling_procedure.pdf",
+      "path": "data\\pdfs\\8_TNEA_2024_Counselling_procedure.pdf",
+      "doc_id": "8_TNEA_2024_Counselling_procedure",
+      "md5": "cf06b75ecfa24a63d22e9ce6c54d44cc",
+      "num_pages": 8,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "ACADEMIC_DAP_RANK_LIST_2025.pdf",
+      "path": "data\\pdfs\\ACADEMIC_DAP_RANK_LIST_2025.pdf",
+      "doc_id": "ACADEMIC_DAP_RANK_LIST_2025",
+      "md5": "d397d574d37fc6db15e626249909c63e",
+      "num_pages": 11,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "ACADEMIC_GENERAL_RANK_LIST_2025.pdf",
+      "path": "data\\pdfs\\ACADEMIC_GENERAL_RANK_LIST_2025.pdf",
+      "doc_id": "ACADEMIC_GENERAL_RANK_LIST_2025",
+      "md5": "82a05591ae73ad75e4124d56fc9105c5",
+      "num_pages": 5439,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "ACADEMIC_GOVT_RANK_LIST_2025.pdf",
+      "path": "data\\pdfs\\ACADEMIC_GOVT_RANK_LIST_2025.pdf",
+      "doc_id": "ACADEMIC_GOVT_RANK_LIST_2025",
+      "md5": "0456638ae5cb3e2f00bcc902aaa742c8",
+      "num_pages": 1090,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "Admissioninstructions2025.pdf",
+      "path": "data\\pdfs\\Admissioninstructions2025.pdf",
+      "doc_id": "Admissioninstructions2025",
+      "md5": "4375de9471ed90a1a1eddb86e30e3b29",
+      "num_pages": 1,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "Anna_University_About_Us.pdf",
+      "path": "data\\pdfs\\Anna_University_About_Us.pdf",
+      "doc_id": "Anna_University_About_Us",
+      "md5": "eaac21a10b238b31f17002d37d9fc84c",
+      "num_pages": 6,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "April_May_2024_pass_percentage.pdf",
+      "path": "data\\pdfs\\April_May_2024_pass_percentage.pdf",
+      "doc_id": "April_May_2024_pass_percentage",
+      "md5": "12a4572144117d035e9c62a20a448fa3",
+      "num_pages": 23,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_Biomedical_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_E_Biomedical_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "B_E_Biomedical_Engineering_Syllabus_R2023",
+      "md5": "b5d971db5c3c943b39d22261c17c3664",
+      "num_pages": 34,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_CSE_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_E_CSE_Syllabus_R2023.pdf",
+      "doc_id": "B_E_CSE_Syllabus_R2023",
+      "md5": "41f29a4bcbf55ebc9a1e0dc2190f6c2c",
+      "num_pages": 36,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_Electrical_and_Electronics_Engineering_PartTime_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_E_Electrical_and_Electronics_Engineering_PartTime_Syllabus_R2023.pdf",
+      "doc_id": "B_E_Electrical_and_Electronics_Engineering_PartTime_Syllabus_R2023",
+      "md5": "9538bc9a446fc7c7aa8b05b48f6c6c20",
+      "num_pages": 116,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_Electrical_and_Electronics_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_E_Electrical_and_Electronics_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "B_E_Electrical_and_Electronics_Engineering_Syllabus_R2023",
+      "md5": "1f4d875e58dc8b6959584c91a5405057",
+      "num_pages": 42,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_Electronics_and_Communication_Engineering_Syllabus_R2017.pdf",
+      "path": "data\\pdfs\\B_E_Electronics_and_Communication_Engineering_Syllabus_R2017.pdf",
+      "doc_id": "B_E_Electronics_and_Communication_Engineering_Syllabus_R2017",
+      "md5": "31744b48a3efe6e10a266899aeb68602",
+      "num_pages": 80,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_Electronics_and_Communication_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_E_Electronics_and_Communication_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "B_E_Electronics_and_Communication_Engineering_Syllabus_R2023",
+      "md5": "c87a481521742f6a32e2bf821503a38f",
+      "num_pages": 34,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_Industrial_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_E_Industrial_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "B_E_Industrial_Engineering_Syllabus_R2023",
+      "md5": "be4e12705b58ee66b3cf0b9a776c501e",
+      "num_pages": 40,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_Manufacturing_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_E_Manufacturing_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "B_E_Manufacturing_Engineering_Syllabus_R2023",
+      "md5": "ec05fc27c976b702313deec98717dbb9",
+      "num_pages": 46,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_Material_Science_and_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_E_Material_Science_and_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "B_E_Material_Science_and_Engineering_Syllabus_R2023",
+      "md5": "b6165befc60112fa4a3f8e810a4965f3",
+      "num_pages": 189,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_Mechanical_Engineering_PartTime_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_E_Mechanical_Engineering_PartTime_Syllabus_R2023.pdf",
+      "doc_id": "B_E_Mechanical_Engineering_PartTime_Syllabus_R2023",
+      "md5": "f5bd24d32f7bcb9d7758f59defef0185",
+      "num_pages": 139,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_Mechanical_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_E_Mechanical_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "B_E_Mechanical_Engineering_Syllabus_R2023",
+      "md5": "eebcd961fbf9e1b485057ca168d355fa",
+      "num_pages": 39,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_Mechanical_Engineering_Tamil_Medium_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_E_Mechanical_Engineering_Tamil_Medium_Syllabus_R2023.pdf",
+      "doc_id": "B_E_Mechanical_Engineering_Tamil_Medium_Syllabus_R2023",
+      "md5": "eebcd961fbf9e1b485057ca168d355fa",
+      "num_pages": 39,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_Mining_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_E_Mining_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "B_E_Mining_Engineering_Syllabus_R2023",
+      "md5": "e136ae002f43a863fbdececb9e3ec7e8",
+      "num_pages": 40,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_E_Printing_and_Packaging_Technology_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_E_Printing_and_Packaging_Technology_Syllabus_R2023.pdf",
+      "doc_id": "B_E_Printing_and_Packaging_Technology_Syllabus_R2023",
+      "md5": "9c498a7af5648f68f4ccded2d6c58624",
+      "num_pages": 37,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_TECH_Electronics_Engineering_VLSI_Design_and_Technology_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_TECH_Electronics_Engineering_VLSI_Design_and_Technology_Syllabus_R2023.pdf",
+      "doc_id": "B_TECH_Electronics_Engineering_VLSI_Design_and_Technology_Syllabus_R2023",
+      "md5": "4b2a8e7d669726cdbf69a263d931b607",
+      "num_pages": 271,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "B_TECH_IT_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\B_TECH_IT_Syllabus_R2023.pdf",
+      "doc_id": "B_TECH_IT_Syllabus_R2023",
+      "md5": "bac41da7f37fef48067d7780e7a4954a",
+      "num_pages": 34,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "Brochure_Certificate_course_2025_on_Intellectual_Property_CIPR.pdf",
+      "path": "data\\pdfs\\Brochure_Certificate_course_2025_on_Intellectual_Property_CIPR.pdf",
+      "doc_id": "Brochure_Certificate_course_2025_on_Intellectual_Property_CIPR",
+      "md5": "8292fbffc2f1e180e6aa77f458efbfaf",
+      "num_pages": 1,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "ceap-certificates-required-2025.pdf",
+      "path": "data\\pdfs\\ceap-certificates-required-2025.pdf",
+      "doc_id": "ceap-certificates-required-2025",
+      "md5": "25e8a7f61309734d2897d4500fe0adc4",
+      "num_pages": 7,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "ceap-college-information-2025.pdf",
+      "path": "data\\pdfs\\ceap-college-information-2025.pdf",
+      "doc_id": "ceap-college-information-2025",
+      "md5": "e2c813ea811115d6982e876cb9cd8813",
+      "num_pages": 20,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "ceap-gate-instructions-2025.pdf",
+      "path": "data\\pdfs\\ceap-gate-instructions-2025.pdf",
+      "doc_id": "ceap-gate-instructions-2025",
+      "md5": "788c10883679eaddf399824d4d946f05",
+      "num_pages": 71,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "ceap-instruction-2025.pdf",
+      "path": "data\\pdfs\\ceap-instruction-2025.pdf",
+      "doc_id": "ceap-instruction-2025",
+      "md5": "d80246c6aafd29e79ce0d5a19112db63",
+      "num_pages": 2,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "ceeta-elg-2025.pdf",
+      "path": "data\\pdfs\\ceeta-elg-2025.pdf",
+      "doc_id": "ceeta-elg-2025",
+      "md5": "f50a8e7e58d6689a49920802121b7736",
+      "num_pages": 44,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "ceeta-pg_counselling_schedule-ceap-2025.pdf",
+      "path": "data\\pdfs\\ceeta-pg_counselling_schedule-ceap-2025.pdf",
+      "doc_id": "ceeta-pg_counselling_schedule-ceap-2025",
+      "md5": "bc3a706210749c000a9d32ebbccb892e",
+      "num_pages": 2,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "ceeta-vac-2025.pdf",
+      "path": "data\\pdfs\\ceeta-vac-2025.pdf",
+      "doc_id": "ceeta-vac-2025",
+      "md5": "3e1cc3035acfb3a7763b559c4201d477",
+      "num_pages": 6,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "FAQs_for_Counselling_Queries_english.pdf",
+      "path": "data\\pdfs\\FAQs_for_Counselling_Queries_english.pdf",
+      "doc_id": "FAQs_for_Counselling_Queries_english",
+      "md5": "8ceccbbda4086bf9a40d492cb9842ebe",
+      "num_pages": 7,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M.E. M.TECH. (CEETA)_ADMISSION_SCHEDULE_FEE_STRUCTURE _&_HOSTEL_FEE_STRUCTURE.pdf",
+      "path": "data\\pdfs\\M.E. M.TECH. (CEETA)_ADMISSION_SCHEDULE_FEE_STRUCTURE _&_HOSTEL_FEE_STRUCTURE.pdf",
+      "doc_id": "M.E._M.TECH._(CEETA)_ADMISSION_SCHEDULE_FEE_STRUCTURE__&_HOSTEL_FEE_STRUCTURE",
+      "md5": "a5baab447eb6a913ad3a33538ba5e43d",
+      "num_pages": 5,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Applied_Electronics_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Applied_Electronics_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Applied_Electronics_Syllabus_R2023",
+      "md5": "f0f3f45b00db31130d99aae7463b15f3",
+      "num_pages": 48,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Biomedical_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Biomedical_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Biomedical_Engineering_Syllabus_R2023",
+      "md5": "6a368d915e5475e9063d238ca242c032",
+      "num_pages": 67,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Communication_System_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Communication_System_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Communication_System_Syllabus_R2023",
+      "md5": "d6457aa219ff589562919127b53e1d49",
+      "num_pages": 62,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Computer_Integrated_Manufacturing_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Computer_Integrated_Manufacturing_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Computer_Integrated_Manufacturing_Syllabus_R2023",
+      "md5": "fd01c416de2cb0987f65496c443c7200",
+      "num_pages": 70,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Construction_Engineering_and_Management_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Construction_Engineering_and_Management_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Construction_Engineering_and_Management_Syllabus_R2023",
+      "md5": "322a4653559713dfa97cae7d422f74d3",
+      "num_pages": 46,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Control_and_Instrumentation_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Control_and_Instrumentation_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Control_and_Instrumentation_Engineering_Syllabus_R2023",
+      "md5": "f5dde68359992b873d0f1c72e1e77052",
+      "num_pages": 80,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_CSE_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_CSE_Syllabus_R2023.pdf",
+      "doc_id": "M_E_CSE_Syllabus_R2023",
+      "md5": "53f5fcab419da5431fcf4f901a137eaa",
+      "num_pages": 77,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Embedded_System_Technologies_PartTime_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Embedded_System_Technologies_PartTime_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Embedded_System_Technologies_PartTime_Syllabus_R2023",
+      "md5": "0623b17364a87154a64971a3e97b558b",
+      "num_pages": 95,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Embedded_System_Technologies_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Embedded_System_Technologies_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Embedded_System_Technologies_Syllabus_R2023",
+      "md5": "0623b17364a87154a64971a3e97b558b",
+      "num_pages": 95,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Energy_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Energy_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Energy_Engineering_Syllabus_R2023",
+      "md5": "c7ff5a2714f1f996036ce530642e57c8",
+      "num_pages": 70,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Engineering_Design_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Engineering_Design_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Engineering_Design_Syllabus_R2023",
+      "md5": "8761cddd1db8d2f53b70dd82aaa80ade",
+      "num_pages": 59,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Environmental_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Environmental_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Environmental_Engineering_Syllabus_R2023",
+      "md5": "85fdf619ba594fe8e875cead3ba3ab69",
+      "num_pages": 51,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_High_Voltage_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_High_Voltage_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_E_High_Voltage_Engineering_Syllabus_R2023",
+      "md5": "9d186f396fbc9114d837068af0f590b3",
+      "num_pages": 106,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Hydrology_and_Water_Resources_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Hydrology_and_Water_Resources_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Hydrology_and_Water_Resources_Engineering_Syllabus_R2023",
+      "md5": "7359108b393ad517a44e9f0971ad50aa",
+      "num_pages": 47,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Industrial_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Industrial_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Industrial_Engineering_Syllabus_R2023",
+      "md5": "7a4b7979ef0f9277411b8ad4f49d3c63",
+      "num_pages": 79,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Internal_Combustion_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Internal_Combustion_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Internal_Combustion_Engineering_Syllabus_R2023",
+      "md5": "bf289efa0365bde76ceafa34071f6dac",
+      "num_pages": 63,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Irrigation_Water_Management_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Irrigation_Water_Management_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Irrigation_Water_Management_Syllabus_R2023",
+      "md5": "dc18ae1988a8e9bd9eef2171852e45cd",
+      "num_pages": 45,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Manufacturing_Systems_and_Management_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Manufacturing_Systems_and_Management_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Manufacturing_Systems_and_Management_Syllabus_R2023",
+      "md5": "0a259d8c5ef4f11f53fa2641943d3ec4",
+      "num_pages": 51,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Medical_Electronics_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Medical_Electronics_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Medical_Electronics_Syllabus_R2023",
+      "md5": "e8e927d200823f53e61dee44cd66e23a",
+      "num_pages": 57,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Mobility_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Mobility_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Mobility_Engineering_Syllabus_R2023",
+      "md5": "5c4f6457508adec8d582f0201d334d06",
+      "num_pages": 62,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Power_Electronics_and_Drives_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Power_Electronics_and_Drives_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Power_Electronics_and_Drives_Syllabus_R2023",
+      "md5": "7087f3dd9cd79e13ab5603ea911862df",
+      "num_pages": 87,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Power_Engineering_and_Management_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Power_Engineering_and_Management_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Power_Engineering_and_Management_Syllabus_R2023",
+      "md5": "269c71ebb6d50a52988832f7bafc2b69",
+      "num_pages": 74,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Power_Systems_Engineering_PartTime_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Power_Systems_Engineering_PartTime_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Power_Systems_Engineering_PartTime_Syllabus_R2023",
+      "md5": "136d1783ca394e969ecb02463d1faf20",
+      "num_pages": 58,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Power_Systems_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Power_Systems_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Power_Systems_Engineering_Syllabus_R2023",
+      "md5": "136d1783ca394e969ecb02463d1faf20",
+      "num_pages": 58,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Printing_and_Packaging_Technology_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Printing_and_Packaging_Technology_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Printing_and_Packaging_Technology_Syllabus_R2023",
+      "md5": "824d8c48cbed25db7c026371dbe05db0",
+      "num_pages": 62,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Product_Design_and_Development_PartTime_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Product_Design_and_Development_PartTime_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Product_Design_and_Development_PartTime_Syllabus_R2023",
+      "md5": "268876e0ce27ec8b207b9e2e30411bd8",
+      "num_pages": 68,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Product_Design_and_Development_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Product_Design_and_Development_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Product_Design_and_Development_Syllabus_R2023",
+      "md5": "268876e0ce27ec8b207b9e2e30411bd8",
+      "num_pages": 68,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Quality_Engineering_and_Management_PartTime_Syllabus_R2019.pdf",
+      "path": "data\\pdfs\\M_E_Quality_Engineering_and_Management_PartTime_Syllabus_R2019.pdf",
+      "doc_id": "M_E_Quality_Engineering_and_Management_PartTime_Syllabus_R2019",
+      "md5": "aac4e36e2e9e3ed3f421ba3b0a9bc62c",
+      "num_pages": 63,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Quality_Engineering_and_Management_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Quality_Engineering_and_Management_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Quality_Engineering_and_Management_Syllabus_R2023",
+      "md5": "7591725d0276ac3645400bdc11ff7479",
+      "num_pages": 74,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Remote_Sensing_and_Geomatics_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Remote_Sensing_and_Geomatics_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Remote_Sensing_and_Geomatics_Syllabus_R2023",
+      "md5": "449174a8cbbf8f10f97796a6e78a7343",
+      "num_pages": 57,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Soil_Mechanics_and_Foundation_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Soil_Mechanics_and_Foundation_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Soil_Mechanics_and_Foundation_Engineering_Syllabus_R2023",
+      "md5": "8cf2373efca1bef077b47d3b2c03cfd4",
+      "num_pages": 46,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Solar_Energy_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Solar_Energy_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Solar_Energy_Syllabus_R2023",
+      "md5": "e69bc90577d6c5280b9bd1481d3cd755",
+      "num_pages": 63,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Structural_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Structural_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Structural_Engineering_Syllabus_R2023",
+      "md5": "e5efea066f91ef5894d1b3d9cae9f698",
+      "num_pages": 43,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Thermal_Engineering_PartTime_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Thermal_Engineering_PartTime_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Thermal_Engineering_PartTime_Syllabus_R2023",
+      "md5": "c3f23dc4752f251f3c745d364b9da326",
+      "num_pages": 81,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Thermal_Engineering_with_Specialisation_in_Refrigeration_and_Air_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Thermal_Engineering_with_Specialisation_in_Refrigeration_and_Air_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Thermal_Engineering_with_Specialisation_in_Refrigeration_and_Air_Syllabus_R2023",
+      "md5": "4f985543f5fc5fa0dec9f7c269113280",
+      "num_pages": 59,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Thermal_Engineering_with_specialization_in_engines_and_hybrid_technologies_Mechanical_Engineering.pdf",
+      "path": "data\\pdfs\\M_E_Thermal_Engineering_with_specialization_in_engines_and_hybrid_technologies_Mechanical_Engineering.pdf",
+      "doc_id": "M_E_Thermal_Engineering_with_specialization_in_engines_and_hybrid_technologies_Mechanical_Engineering",
+      "md5": "04bb92a33287ef2479df65638bcc463f",
+      "num_pages": 1,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Transportation_Engineering_PartTime_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Transportation_Engineering_PartTime_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Transportation_Engineering_PartTime_Syllabus_R2023",
+      "md5": "38a1873e315c3dd480c19a613fb48083",
+      "num_pages": 4,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_Transportation_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_Transportation_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_E_Transportation_Engineering_Syllabus_R2023",
+      "md5": "51c4ce7add737cce870d0954d26fd19f",
+      "num_pages": 42,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_E_VLSI_Design_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_E_VLSI_Design_Syllabus_R2023.pdf",
+      "doc_id": "M_E_VLSI_Design_Syllabus_R2023",
+      "md5": "00c9829fa41e3d8b745393626b5f514e",
+      "num_pages": 51,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_TECH_IT_AIDS_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_TECH_IT_AIDS_Syllabus_R2023.pdf",
+      "doc_id": "M_TECH_IT_AIDS_Syllabus_R2023",
+      "md5": "f3710a9ce95f06abf0b557ee7bbe993a",
+      "num_pages": 59,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_TECH_IT_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_TECH_IT_Syllabus_R2023.pdf",
+      "doc_id": "M_TECH_IT_Syllabus_R2023",
+      "md5": "9dcfb9a3bdf03893c7e2b87038b3bdea",
+      "num_pages": 61,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_TECH_Laser_and_Electro_Optical_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_TECH_Laser_and_Electro_Optical_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_TECH_Laser_and_Electro_Optical_Engineering_Syllabus_R2023",
+      "md5": "b2244e1f5e4eb2f0cc9d6335c39b3487",
+      "num_pages": 49,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "M_TECH_Polymer_Science_and_Engineering_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\M_TECH_Polymer_Science_and_Engineering_Syllabus_R2023.pdf",
+      "doc_id": "M_TECH_Polymer_Science_and_Engineering_Syllabus_R2023",
+      "md5": "151def639c5f7f04c3ad5556313ee5e6",
+      "num_pages": 48,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MBA_Master_of_Business_Administration_PartTime_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MBA_Master_of_Business_Administration_PartTime_Syllabus_R2023.pdf",
+      "doc_id": "MBA_Master_of_Business_Administration_PartTime_Syllabus_R2023",
+      "md5": "acb2be984a79f140fd501f561252654d",
+      "num_pages": 109,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MBA_Master_of_Business_Administration_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MBA_Master_of_Business_Administration_Syllabus_R2023.pdf",
+      "doc_id": "MBA_Master_of_Business_Administration_Syllabus_R2023",
+      "md5": "acb2be984a79f140fd501f561252654d",
+      "num_pages": 109,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MBA_Tourism_Management_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MBA_Tourism_Management_Syllabus_R2023.pdf",
+      "doc_id": "MBA_Tourism_Management_Syllabus_R2023",
+      "md5": "edf43c31da56d321b062494f0e8dec2c",
+      "num_pages": 52,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MCA_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MCA_Syllabus_R2023.pdf",
+      "doc_id": "MCA_Syllabus_R2023",
+      "md5": "0b015f285d92d3860a9a97d8bc41f405",
+      "num_pages": 73,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "Minutes of the Selection Committee Meeting CMRG IES.pdf",
+      "path": "data\\pdfs\\Minutes of the Selection Committee Meeting CMRG IES.pdf",
+      "doc_id": "Minutes_of_the_Selection_Committee_Meeting_CMRG_IES",
+      "md5": "6115a9d243917d4f5192d71907e496fa",
+      "num_pages": 15,
+      "has_text_layer": false,
+      "pages_low_text": [
+        1,
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "filename": "MSc_Applied_Chemistry_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MSc_Applied_Chemistry_Syllabus_R2023.pdf",
+      "doc_id": "MSc_Applied_Chemistry_Syllabus_R2023",
+      "md5": "b98a0fdf851f56f3efc3a92372d3106c",
+      "num_pages": 50,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MSc_Applied_Geology_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MSc_Applied_Geology_Syllabus_R2023.pdf",
+      "doc_id": "MSc_Applied_Geology_Syllabus_R2023",
+      "md5": "605cdcfddd6120c2ca056645215d7ed0",
+      "num_pages": 64,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MSc_Computer_Science_5years_Integrated_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MSc_Computer_Science_5years_Integrated_Syllabus_R2023.pdf",
+      "doc_id": "MSc_Computer_Science_5years_Integrated_Syllabus_R2023",
+      "md5": "6645f25428938cab78a67347324b84a2",
+      "num_pages": 129,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MSc_Electronic_Media_2years_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MSc_Electronic_Media_2years_Syllabus_R2023.pdf",
+      "doc_id": "MSc_Electronic_Media_2years_Syllabus_R2023",
+      "md5": "1473836bde545e8f4d498f46a45e13cd",
+      "num_pages": 93,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MSc_Electronic_Media_5years_Integrated_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MSc_Electronic_Media_5years_Integrated_Syllabus_R2023.pdf",
+      "doc_id": "MSc_Electronic_Media_5years_Integrated_Syllabus_R2023",
+      "md5": "ad1348d0a0c50864f203fa2ade516ca7",
+      "num_pages": 209,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MSc_Information_Technology_5years_Integrated_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MSc_Information_Technology_5years_Integrated_Syllabus_R2023.pdf",
+      "doc_id": "MSc_Information_Technology_5years_Integrated_Syllabus_R2023",
+      "md5": "3028c348d44db99b736d3aac3fe5ea02",
+      "num_pages": 133,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MSc_Materials_Science_2years_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MSc_Materials_Science_2years_Syllabus_R2023.pdf",
+      "doc_id": "MSc_Materials_Science_2years_Syllabus_R2023",
+      "md5": "849d22d2105ebc01ce2cb54eeb83e5bd",
+      "num_pages": 67,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MSc_Mathematics_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MSc_Mathematics_Syllabus_R2023.pdf",
+      "doc_id": "MSc_Mathematics_Syllabus_R2023",
+      "md5": "0d2267d1ed66a4e068e1d723ecf0c5bf",
+      "num_pages": 75,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MSc_Medical_Physics_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MSc_Medical_Physics_Syllabus_R2023.pdf",
+      "doc_id": "MSc_Medical_Physics_Syllabus_R2023",
+      "md5": "e1e829b9a828111092ba6fc220c1f4df",
+      "num_pages": 60,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MSc_Multimedia_Specialisation_in_Visual_Communication_2years_Syllabus_R2023.pdf",
+      "path": "data\\pdfs\\MSc_Multimedia_Specialisation_in_Visual_Communication_2years_Syllabus_R2023.pdf",
+      "doc_id": "MSc_Multimedia_Specialisation_in_Visual_Communication_2years_Syllabus_R2023",
+      "md5": "4b612ac7361755d3a7a1a615b282e89e",
+      "num_pages": 88,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "MSRegulations.pdf",
+      "path": "data\\pdfs\\MSRegulations.pdf",
+      "doc_id": "MSRegulations",
+      "md5": "4d74fea2fca218266b88556159589d84",
+      "num_pages": 47,
+      "has_text_layer": true,
+      "pages_low_text": [
+        2
+      ]
+    },
+    {
+      "filename": "Performance-November-December-2024.pdf",
+      "path": "data\\pdfs\\Performance-November-December-2024.pdf",
+      "doc_id": "Performance-November-December-2024",
+      "md5": "7a70274aba07591f5637e46cc689f221",
+      "num_pages": 23,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "telephone_directory.pdf",
+      "path": "data\\pdfs\\telephone_directory.pdf",
+      "doc_id": "telephone_directory",
+      "md5": "6da882a0cebb1bb94fe2d7ecb96d2732",
+      "num_pages": 70,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "TNEA_Tent_Schedule_2025.pdf",
+      "path": "data\\pdfs\\TNEA_Tent_Schedule_2025.pdf",
+      "doc_id": "TNEA_Tent_Schedule_2025",
+      "md5": "7d5a4193356227bf2981c609a3342ea8",
+      "num_pages": 7,
+      "has_text_layer": true,
+      "pages_low_text": []
+    },
+    {
+      "filename": "UG_REGULATIONS_2023_Rev1.2024_Final_Signed.pdf",
+      "path": "data\\pdfs\\UG_REGULATIONS_2023_Rev1.2024_Final_Signed.pdf",
+      "doc_id": "UG_REGULATIONS_2023_Rev1.2024_Final_Signed",
+      "md5": "7d33dcb115bee820d11d8d2c6c363d39",
+      "num_pages": 51,
+      "has_text_layer": true,
+      "pages_low_text": [
+        3
+      ]
+    }
+  ]
+}
